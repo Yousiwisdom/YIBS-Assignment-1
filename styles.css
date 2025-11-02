@@ -1,0 +1,8 @@
+h1{
+    color: rgba(31, 190, 17, 0.616);
+    flex-direction: row-reverse;
+    justify-items: center;
+}
+button{
+    color: aqua;
+}
